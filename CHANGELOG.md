@@ -1,5 +1,15 @@
 # Changelog
 
+## 4.0.0 - 2026-12-13
+## 🎉 New Features
+- added mailchimp data extension point
+- silverstripe 6 compatibility
+
+## 🏗️ Build System
+- removed old workflow files
+
+
+
 ## 3.0.3 - 2026-06-17
 
 
