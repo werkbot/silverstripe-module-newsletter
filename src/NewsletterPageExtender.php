@@ -29,7 +29,6 @@ class NewsletterPageExtender extends Extension
   public function onAfterPopulateDefaults()
   {
     $this->getOwner()->NewsletterShowHide = true;
-    parent::onAfterPopulateDefaults();
   }
 
   public function updateSettingsFields(FieldList $fields)
