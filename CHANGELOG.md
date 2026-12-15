@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.0.1 - 2026-12-15
+## 🐛 Bugfixes
+- Remove parent call in onAfterPopulateDefaults
+
+
+
 ## 4.0.0 - 2026-12-13
 ## 🎉 New Features
 - added mailchimp data extension point
